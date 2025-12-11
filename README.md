@@ -136,4 +136,4 @@ Distributed under the MIT License. See `LICENSE` for full terms.
 ## 📬 Contact
 
 **Sai Hemanth** - Flutter Developer  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin)](https://www.linkedin.com/in/thogaruchesti-hemanth/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin)](https://www.linkedin.com/in/abhinay-manikanti-9ab152275/)
